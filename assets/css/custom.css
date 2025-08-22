@@ -1,0 +1,48 @@
+/*------------------------------------------------------------------
+    File Name: custom.css
+-------------------------------------------------------------------*/
+
+/** ADD YOUR AWESOME CODES HERE **/
+/* Warna gold untuk menu yang aktif */
+.nav-sidebar .nav-item>.nav-link.active {
+    background-color: gold !important;
+    color: black !important;
+    font-weight: bold;
+}
+
+.nav-link.active {
+    background-color: #ffc107 !important; /* Warna kuning */
+    color: black !important;
+    font-weight: bold;
+}
+
+
+.logo-shadow {
+    background-color: white !important;
+    /* Warna putih di belakang */
+    padding: 2px !important;
+    /* Tambahkan ruang putih */
+    border-radius: 50% !important;
+    /* Efek lingkaran */
+
+}
+
+    .brand-container {
+        display: flex !important;
+        align-items: center !important;  /* Vertikal tengah */
+        justify-content: flex-start !important;  /* Agar konten berada di kiri */
+    }
+
+    .brand-container h4 {
+        margin: 0 10px !important;  /* Menambahkan jarak antar tulisan */
+    }
+
+    .brand-image {
+        margin-right: 15px !important;  /* Menambahkan jarak antara gambar dan tulisan pertama */
+        margin-left: 15px !important;  /* Menambahkan jarak antara gambar dan tulisan kedua */
+    }
+
+
+
+
+
